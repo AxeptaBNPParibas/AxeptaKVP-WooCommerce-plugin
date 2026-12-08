@@ -19,15 +19,6 @@ Le module Axepta BNP Paribas pour WooCommerce permet d'accepter des paiements s�
 
 **Version actuelle : 2.10.0**
 
-## Compatibilité
-
-| | Minimum | Maximum |
-|---|---|---|
-| WooCommerce | 6.9 | 11.3 |
-| PHP | 7.4 | 8.5 |
-
-WooCommerce **6.9** minimum, WordPress **5.8** minimum (testé jusqu'à WooCommerce 11.3 et WordPress 7.1). La version de PHP utilisable dépend aussi de celle que supporte votre version de WooCommerce.
-
 ## 💳 Moyens de paiement
 
 À activer par compte, selon le contrat souscrit :
